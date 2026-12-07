@@ -176,7 +176,6 @@ frames = SubResource( 2 )
 playing = true
 
 [node name="TextureButton" type="TextureButton" parent="."]
-visible = false
 margin_left = 912.0
 margin_top = 141.0
 margin_right = 1675.0
@@ -200,6 +199,7 @@ pitch_scale = 1.5
 autoplay = true
 
 [node name="PanelContainer" type="PanelContainer" parent="."]
+visible = false
 margin_left = 787.0
 margin_top = 118.0
 margin_right = 1865.0
@@ -207,6 +207,7 @@ margin_bottom = 911.0
 custom_styles/panel = SubResource( 4 )
 
 [node name="panelcross" type="TextureButton" parent="."]
+visible = false
 margin_left = 786.0
 margin_top = 23.0
 margin_right = 891.0
@@ -216,6 +217,7 @@ texture_hover = ExtResource( 24 )
 expand = true
 
 [node name="soundslider" type="VSlider" parent="."]
+visible = false
 margin_left = 1019.0
 margin_top = 263.0
 margin_right = 1051.0
@@ -239,6 +241,7 @@ custom_fonts/font = SubResource( 8 )
 text = "100%"
 
 [node name="SOUND" type="Label" parent="."]
+visible = false
 margin_left = 801.0
 margin_top = 134.0
 margin_right = 1118.0
@@ -260,7 +263,7 @@ text = "htp"
 align = 1
 valign = 1
 
-[node name="Label" type="Label" parent="SOUND"]
+[node name="howtoplay" type="Label" parent="SOUND"]
 margin_left = 615.0
 margin_top = 61.0
 margin_right = 1087.0

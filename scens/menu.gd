@@ -17,7 +17,7 @@ func _ready():
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 #func _process(delta):
-#	pass
+#	pass   
 
 
 func _on_TextureButton_pressed():
@@ -32,6 +32,10 @@ func _on_play_pressed():
 
 func _on_settings_pressed():
 	$TextureButton.visible = false
+	$PanelContainer.visible = true
+	$SOUND.visible = true
+	$panelcross.visible = true
+	$soundslider.visible = true
 
 
 func _on_credits_pressed():
@@ -61,4 +65,8 @@ func _on_soundslider_value_changed(value):
 
 
 func _on_panelcross_pressed():
-	pass # Replace with function body.
+	$TextureButton.visible = true
+	$PanelContainer.visible = false
+	$SOUND.visible = false
+	$panelcross.visible = false
+	$soundslider.visible = false
