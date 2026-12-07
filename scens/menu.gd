@@ -22,5 +22,21 @@ func _ready():
 
 func _on_TextureButton_pressed():
 	$TextureButtonblushed.visible = true 
-	yield(get_tree().create_timer(1.0), "timeout")
+	yield(get_tree().create_timer(2.0), "timeout")
 	$TextureButtonblushed.visible = false
+
+
+func _on_play_pressed():
+	pass # Replace with function body.
+
+
+func _on_settings_pressed():
+	pass # Replace with function body.
+
+
+func _on_credits_pressed():
+	pass # Replace with function body.
+
+
+func _on_exit_pressed():
+	pass # Replace with function body.
