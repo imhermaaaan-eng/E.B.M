@@ -1,4 +1,4 @@
-[gd_scene load_steps=37 format=2]
+[gd_scene load_steps=38 format=2]
 
 [ext_resource path="res://uv ui idc/zglvk/zegolovok_huli2.png" type="Texture" id=1]
 [ext_resource path="res://uv ui idc/buttms/third.png" type="Texture" id=2]
@@ -69,6 +69,10 @@ font_data = ExtResource( 18 )
 
 [sub_resource type="DynamicFont" id=9]
 size = 88
+font_data = ExtResource( 18 )
+
+[sub_resource type="DynamicFont" id=10]
+size = 36
 font_data = ExtResource( 18 )
 
 [node name="menu" type="Node2D"]
@@ -196,9 +200,9 @@ pitch_scale = 1.5
 autoplay = true
 
 [node name="PanelContainer" type="PanelContainer" parent="."]
-margin_left = 788.0
+margin_left = 787.0
 margin_top = 118.0
-margin_right = 1866.0
+margin_right = 1865.0
 margin_bottom = 911.0
 custom_styles/panel = SubResource( 4 )
 
@@ -242,6 +246,28 @@ margin_bottom = 221.0
 custom_colors/font_color = Color( 0, 0, 0, 1 )
 custom_fonts/font = SubResource( 9 )
 text = "SOUND"
+align = 1
+valign = 1
+
+[node name="htp" type="Label" parent="SOUND"]
+margin_left = 450.0
+margin_top = 1.0
+margin_right = 920.0
+margin_bottom = 108.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 9 )
+text = "htp"
+align = 1
+valign = 1
+
+[node name="Label" type="Label" parent="SOUND"]
+margin_left = 615.0
+margin_top = 61.0
+margin_right = 1087.0
+margin_bottom = 162.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 10 )
+text = "how_to_play_!?"
 align = 1
 valign = 1
 
