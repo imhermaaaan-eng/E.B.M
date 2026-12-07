@@ -43,4 +43,22 @@ func _on_exit_pressed():
 
 
 func _on_soundslider_value_changed(value):
-	AudioServer.set_bus_volume_db(0, value * 40 - 40)
+	if value == 0:
+		$soundslider/procent.text = "0%"
+		AudioServer.set_bus_volume_db(0, -80)
+	if value == 25:
+		$soundslider/procent.text = "25%"
+		AudioServer.set_bus_volume_db(0, -30)
+	if value == 50:
+		$soundslider/procent.text = "50%"
+		AudioServer.set_bus_volume_db(0, -15)
+	if value == 75:
+		$soundslider/procent.text = "75%"
+		AudioServer.set_bus_volume_db(0, -10)
+	if value == 100:
+		$soundslider/procent.text = "100%"
+		AudioServer.set_bus_volume_db(0, 0)
+
+
+func _on_panelcross_pressed():
+	pass # Replace with function body.
