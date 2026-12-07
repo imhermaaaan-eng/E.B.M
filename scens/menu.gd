@@ -8,8 +8,12 @@ extends Node2D
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	pass # Replace with function body.
-
+	Input.set_custom_mouse_cursor(
+		load("res://uv ui idc/cursor-prosto.png"),
+		Input.CURSOR_ARROW,
+		Vector2(0, 0)
+	)
+   
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 #func _process(delta):
