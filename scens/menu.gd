@@ -21,6 +21,6 @@ func _ready():
 
 
 func _on_TextureButton_pressed():
-	$TextureButton.texture_normal = ("res://sprits/messir/mes-blush.png")
+	$TextureButtonblushed.visible = true 
 	yield(get_tree().create_timer(1.0), "timeout")
-	$TextureButton.texture_normal = old_texture
+	$TextureButtonblushed.visible = false
