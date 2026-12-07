@@ -31,7 +31,7 @@ func _on_play_pressed():
 
 
 func _on_settings_pressed():
-	pass # Replace with function body.
+	$TextureButton.visible = false
 
 
 func _on_credits_pressed():
@@ -40,3 +40,7 @@ func _on_credits_pressed():
 
 func _on_exit_pressed():
 	pass # Replace with function body.
+
+
+func _on_soundslider_value_changed(value):
+	AudioServer.set_bus_volume_db(0, value * 40 - 40)
