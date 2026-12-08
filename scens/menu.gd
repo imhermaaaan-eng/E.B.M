@@ -39,7 +39,10 @@ func _on_settings_pressed():
 
 
 func _on_credits_pressed():
-	pass # Replace with function body.
+	$TextureButton.visible = false
+	$PanelContainer.visible = true
+	$cr_texxt.visible = true
+	$panelcross.visible = true
 
 
 func _on_exit_pressed():
@@ -70,3 +73,4 @@ func _on_panelcross_pressed():
 	$SOUND.visible = false
 	$panelcross.visible = false
 	$soundslider.visible = false
+	$cr_texxt.visible = false
