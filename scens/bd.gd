@@ -17,5 +17,5 @@ func _ready():
 
 
 func _on_Area2D_body_exited(body):
-	$Tween.interpolate_property($KinematicBody2D/Sprite, "position:x", position.x, 477, 1.5)
+	$Tween.interpolate_property($KinematicBody2D/Sprite, "position:x", $Sprite.position.x, 477, 1.5)
 	$Tween.start()
