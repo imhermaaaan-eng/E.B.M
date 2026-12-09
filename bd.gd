@@ -18,4 +18,6 @@ func _physics_process(delta):
 		velocity.x = 200
 	if !Input.is_action_pressed("lefft!") and !Input.is_action_pressed("rright"):
 		velocity.x = 0
-		move_and_slide(velocity)
+	if velocity.x != 0:
+		$Sprite.rotation_degrees += 360 * delta
+	move_and_slide(velocity)

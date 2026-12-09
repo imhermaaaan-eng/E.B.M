@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=2]
+[gd_scene load_steps=12 format=2]
 
 [ext_resource path="res://Charito.ttf" type="DynamicFontData" id=1]
 [ext_resource path="res://uv ui idc/blestki2.png" type="Texture" id=2]
@@ -6,6 +6,7 @@
 [ext_resource path="res://bd.gd" type="Script" id=4]
 [ext_resource path="res://sprits/playr2.png" type="Texture" id=5]
 [ext_resource path="res://sprits/bg/2.png" type="Texture" id=6]
+[ext_resource path="res://scens/bd.gd" type="Script" id=7]
 
 [sub_resource type="DynamicFont" id=3]
 size = 66
@@ -20,7 +21,11 @@ frame_0/texture = ExtResource( 3 )
 frame_1/texture = ExtResource( 2 )
 frame_1/delay_sec = 0.0
 
+[sub_resource type="RectangleShape2D" id=5]
+extents = Vector2( 268.5, 503 )
+
 [node name="bd" type="Node2D"]
+script = ExtResource( 7 )
 
 [node name="TextureRect" type="TextureRect" parent="."]
 margin_right = 40.0
@@ -39,8 +44,6 @@ text = "You're mine!!"
 align = 1
 valign = 1
 
-[node name="Tween" type="Tween" parent="."]
-
 [node name="KinematicBody2D" type="KinematicBody2D" parent="."]
 script = ExtResource( 4 )
 
@@ -48,12 +51,22 @@ script = ExtResource( 4 )
 shape = SubResource( 4 )
 
 [node name="Sprite" type="Sprite" parent="KinematicBody2D"]
-position = Vector2( 881, 369 )
+position = Vector2( 893, 363 )
 texture = ExtResource( 5 )
 
-[node name="TextureRect" type="TextureRect" parent="KinematicBody2D/Sprite"]
-margin_left = -290.0
-margin_top = -346.0
-margin_right = -27.0
-margin_bottom = -43.0
+[node name="Tween" type="Tween" parent="KinematicBody2D"]
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+margin_left = 591.0
+margin_top = 23.0
+margin_right = 854.0
+margin_bottom = 326.0
 texture = SubResource( 2 )
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2( 888, 581 )
+shape = SubResource( 5 )
+
+[connection signal="body_exited" from="Area2D" to="." method="_on_Area2D_body_exited"]
