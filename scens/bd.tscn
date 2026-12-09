@@ -12,7 +12,8 @@
 size = 66
 font_data = ExtResource( 1 )
 
-[sub_resource type="CircleShape2D" id=4]
+[sub_resource type="CircleShape2D" id=6]
+radius = 230.009
 
 [sub_resource type="AnimatedTexture" id=2]
 frames = 2
@@ -48,7 +49,8 @@ valign = 1
 script = ExtResource( 4 )
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="KinematicBody2D"]
-shape = SubResource( 4 )
+position = Vector2( 901, 340 )
+shape = SubResource( 6 )
 
 [node name="Sprite" type="Sprite" parent="KinematicBody2D"]
 position = Vector2( 893, 363 )
