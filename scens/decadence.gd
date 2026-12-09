@@ -34,7 +34,7 @@ func _ready():
 	$Label.text = "I found it in one of the abandoned factories!"
 	$Tween.interpolate_property($Label, "modulate:a", 0, 1, 2.0)
 	$Tween.start()
-	yield(get_tree().create_timer(4.0), "timeout")
+	yield(get_tree().create_timer(3.0), "timeout")
 	get_tree().change_scene("res://scens/bd.tscn")
 #func _process(delta):
 #	pass

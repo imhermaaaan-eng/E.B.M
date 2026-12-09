@@ -7,7 +7,11 @@
 [ext_resource path="res://sprits/playr2.png" type="Texture" id=5]
 [ext_resource path="res://sprits/bg/2.png" type="Texture" id=6]
 
-[sub_resource type="CircleShape2D" id=1]
+[sub_resource type="DynamicFont" id=3]
+size = 66
+font_data = ExtResource( 1 )
+
+[sub_resource type="CircleShape2D" id=4]
 
 [sub_resource type="AnimatedTexture" id=2]
 frames = 2
@@ -16,10 +20,6 @@ frame_0/texture = ExtResource( 3 )
 frame_1/texture = ExtResource( 2 )
 frame_1/delay_sec = 0.0
 
-[sub_resource type="DynamicFont" id=3]
-size = 66
-font_data = ExtResource( 1 )
-
 [node name="bd" type="Node2D"]
 script = ExtResource( 4 )
 
@@ -27,22 +27,6 @@ script = ExtResource( 4 )
 margin_right = 40.0
 margin_bottom = 40.0
 texture = ExtResource( 6 )
-
-[node name="KinematicBody2D" type="KinematicBody2D" parent="TextureRect"]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="TextureRect/KinematicBody2D"]
-shape = SubResource( 1 )
-
-[node name="Sprite" type="Sprite" parent="TextureRect/KinematicBody2D"]
-position = Vector2( 881, 369 )
-texture = ExtResource( 5 )
-
-[node name="TextureRect" type="TextureRect" parent="TextureRect/KinematicBody2D/Sprite"]
-margin_left = -290.0
-margin_top = -346.0
-margin_right = -27.0
-margin_bottom = -43.0
-texture = SubResource( 2 )
 
 [node name="Label" type="Label" parent="."]
 modulate = Color( 1, 1, 1, 0 )
@@ -57,3 +41,19 @@ align = 1
 valign = 1
 
 [node name="Tween" type="Tween" parent="."]
+
+[node name="KinematicBody2D" type="KinematicBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="KinematicBody2D"]
+shape = SubResource( 4 )
+
+[node name="Sprite" type="Sprite" parent="KinematicBody2D"]
+position = Vector2( 881, 369 )
+texture = ExtResource( 5 )
+
+[node name="TextureRect" type="TextureRect" parent="KinematicBody2D/Sprite"]
+margin_left = -290.0
+margin_top = -346.0
+margin_right = -27.0
+margin_bottom = -43.0
+texture = SubResource( 2 )
