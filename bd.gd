@@ -1,6 +1,6 @@
 extends Node2D
 
-var velociy = Vector2.ZERO
+var velocity = Vector2.ZERO
 # Declare member variables here. Examples:
 # var a = 2
 # var b = "text"
@@ -14,4 +14,9 @@ func _ready():
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta):
-	pass
+	if Input.is_action_pressed("lefft!"):
+		velocity.x = -200
+	if Input.is_action_pressed("rright"):
+		velocity.x = 200
+	if !Input.is_action_pressed("lefft!") and !Input.is_action_pressed("rright"):
+		velocity.x = 0
