@@ -290,6 +290,14 @@ text = "By JaHermann!! For MFG Gamblers Jaam! >_<
              thanks for                                   playing :p"
 autowrap = true
 
+[node name="ColorRect2" type="ColorRect" parent="."]
+visible = false
+margin_right = 1924.0
+margin_bottom = 1084.0
+color = Color( 0, 0, 0, 1 )
+
+[node name="Tween" type="Tween" parent="."]
+
 [connection signal="pressed" from="play" to="." method="_on_play_pressed"]
 [connection signal="pressed" from="settings" to="." method="_on_settings_pressed"]
 [connection signal="pressed" from="credits" to="." method="_on_credits_pressed"]

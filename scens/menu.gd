@@ -27,7 +27,11 @@ func _on_TextureButton_pressed():
 
 
 func _on_play_pressed():
-	pass # Replace with function body.
+	$ColorRect2.visible = true
+	$Tween.interpolate_property($ColorRect2, "modulate:a", 1, 0, 2.0)
+	$Tween.start()
+	yield(get_tree().create_timer(2.0), "timeout")
+	get_tree().change_scene("res://scens/decadence.tscn")
 
 
 func _on_settings_pressed():
