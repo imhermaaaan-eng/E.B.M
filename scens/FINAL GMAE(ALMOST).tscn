@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=2]
+[gd_scene load_steps=13 format=2]
 
 [ext_resource path="res://FINAL GMAE(ALMOST).gd" type="Script" id=1]
 [ext_resource path="res://sprits/messir/mes-say.png" type="Texture" id=2]
@@ -6,6 +6,9 @@
 [ext_resource path="res://sprits/messir/mes-SMILW2.png" type="Texture" id=4]
 [ext_resource path="res://sprits/messir/mes-say2.png" type="Texture" id=5]
 [ext_resource path="res://Charito.ttf" type="DynamicFontData" id=6]
+[ext_resource path="res://uv ui idc/buttms/first1.png" type="Texture" id=7]
+[ext_resource path="res://uv ui idc/buttms/third.png" type="Texture" id=8]
+[ext_resource path="res://uv ui idc/buttms/third2.png" type="Texture" id=9]
 
 [sub_resource type="SpriteFrames" id=1]
 animations = [ {
@@ -22,6 +25,10 @@ animations = [ {
 
 [sub_resource type="DynamicFont" id=2]
 size = 33
+font_data = ExtResource( 6 )
+
+[sub_resource type="DynamicFont" id=3]
+size = 39
 font_data = ExtResource( 6 )
 
 [node name="FINAL GMAE(ALMOST)" type="Node2D"]
@@ -48,5 +55,49 @@ margin_bottom = 148.0
 custom_colors/font_color = Color( 1, 0.345098, 0, 1 )
 custom_fonts/font = SubResource( 2 )
 text = "rUNNING FROM ME ISN'T GOOD FOR YOUR OWN SAFETY, MEIN SHATZ"
+align = 1
+valign = 1
+
+[node name="dis" type="TextureButton" parent="."]
+modulate = Color( 1, 1, 1, 0 )
+margin_left = 155.0
+margin_top = 492.0
+margin_right = 603.0
+margin_bottom = 628.0
+texture_normal = ExtResource( 8 )
+texture_pressed = ExtResource( 7 )
+texture_hover = ExtResource( 9 )
+expand = true
+
+[node name="Label" type="Label" parent="dis"]
+margin_left = 24.0
+margin_top = 13.0
+margin_right = 423.0
+margin_bottom = 121.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 3 )
+text = "disagree"
+align = 1
+valign = 1
+
+[node name="agr" type="TextureButton" parent="."]
+modulate = Color( 1, 1, 1, 0 )
+margin_left = 1314.0
+margin_top = 492.0
+margin_right = 1762.0
+margin_bottom = 628.0
+texture_normal = ExtResource( 8 )
+texture_pressed = ExtResource( 7 )
+texture_hover = ExtResource( 9 )
+expand = true
+
+[node name="Label" type="Label" parent="agr"]
+margin_left = 24.0
+margin_top = 13.0
+margin_right = 423.0
+margin_bottom = 121.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 3 )
+text = "agree"
 align = 1
 valign = 1

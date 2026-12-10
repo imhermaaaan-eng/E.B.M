@@ -12,8 +12,20 @@ func _ready():
 	$AnimatedSprite.play("SM")
 	$Tween.interpolate_property($Label, "modulate:a", 0, 1, 1.0)
 	$Tween.start()
-
-
+	yield(get_tree().create_timer(3.0), "timeout")
+	$AnimatedSprite.play("default")
+	yield(get_tree().create_timer(0.5), "timeout")
+	$Tween.interpolate_property($dis, "modulate:a", 0, 1, 1.0)
+	$Tween.interpolate_property($agr, "modulate:a", 0, 1, 1.0)
+	$Tween.start()
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 #func _process(delta):
 #	pass
+
+
+func _on_dis_pressed():
+	pass # Replace with function body.
+
+
+func _on_agr_pressed():
+	pass # Replace with function body.
