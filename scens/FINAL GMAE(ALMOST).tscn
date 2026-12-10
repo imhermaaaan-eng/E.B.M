@@ -1,0 +1,52 @@
+[gd_scene load_steps=9 format=2]
+
+[ext_resource path="res://FINAL GMAE(ALMOST).gd" type="Script" id=1]
+[ext_resource path="res://sprits/messir/mes-say.png" type="Texture" id=2]
+[ext_resource path="res://sprits/messir/mes-SMILW.png" type="Texture" id=3]
+[ext_resource path="res://sprits/messir/mes-SMILW2.png" type="Texture" id=4]
+[ext_resource path="res://sprits/messir/mes-say2.png" type="Texture" id=5]
+[ext_resource path="res://Charito.ttf" type="DynamicFontData" id=6]
+
+[sub_resource type="SpriteFrames" id=1]
+animations = [ {
+"frames": [ ExtResource( 2 ), ExtResource( 5 ) ],
+"loop": true,
+"name": "SM",
+"speed": 5.0
+}, {
+"frames": [ ExtResource( 3 ), ExtResource( 4 ) ],
+"loop": true,
+"name": "default",
+"speed": 1.0
+} ]
+
+[sub_resource type="DynamicFont" id=2]
+size = 33
+font_data = ExtResource( 6 )
+
+[node name="FINAL GMAE(ALMOST)" type="Node2D"]
+script = ExtResource( 1 )
+
+[node name="ColorRect" type="ColorRect" parent="."]
+margin_right = 1930.0
+margin_bottom = 1091.0
+color = Color( 0, 0, 0, 1 )
+
+[node name="AnimatedSprite" type="AnimatedSprite" parent="."]
+position = Vector2( 935, 571 )
+frames = SubResource( 1 )
+playing = true
+
+[node name="Tween" type="Tween" parent="."]
+
+[node name="Label" type="Label" parent="."]
+modulate = Color( 1, 1, 1, 0 )
+margin_left = 124.0
+margin_top = 32.0
+margin_right = 1811.0
+margin_bottom = 148.0
+custom_colors/font_color = Color( 1, 0.345098, 0, 1 )
+custom_fonts/font = SubResource( 2 )
+text = "rUNNING FROM ME ISN'T GOOD FOR YOUR OWN SAFETY, MEIN SHATZ"
+align = 1
+valign = 1
