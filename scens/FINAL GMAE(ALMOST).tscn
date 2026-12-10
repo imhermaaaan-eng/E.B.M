@@ -1,4 +1,4 @@
-[gd_scene load_steps=13 format=2]
+[gd_scene load_steps=15 format=2]
 
 [ext_resource path="res://FINAL GMAE(ALMOST).gd" type="Script" id=1]
 [ext_resource path="res://sprits/messir/mes-say.png" type="Texture" id=2]
@@ -9,6 +9,8 @@
 [ext_resource path="res://uv ui idc/buttms/first1.png" type="Texture" id=7]
 [ext_resource path="res://uv ui idc/buttms/third.png" type="Texture" id=8]
 [ext_resource path="res://uv ui idc/buttms/third2.png" type="Texture" id=9]
+[ext_resource path="res://sprits/messir/mes-calm.png" type="Texture" id=10]
+[ext_resource path="res://sprits/messir/mes-calm2.png" type="Texture" id=11]
 
 [sub_resource type="SpriteFrames" id=1]
 animations = [ {
@@ -16,6 +18,11 @@ animations = [ {
 "loop": true,
 "name": "SM",
 "speed": 5.0
+}, {
+"frames": [ ExtResource( 10 ), ExtResource( 11 ) ],
+"loop": true,
+"name": "calm",
+"speed": 1.0
 }, {
 "frames": [ ExtResource( 3 ), ExtResource( 4 ) ],
 "loop": true,
@@ -101,3 +108,13 @@ custom_fonts/font = SubResource( 3 )
 text = "agree"
 align = 1
 valign = 1
+
+[node name="ColorRect2" type="ColorRect" parent="."]
+visible = false
+self_modulate = Color( 1, 1, 1, 0 )
+margin_right = 1930.0
+margin_bottom = 1091.0
+color = Color( 0, 0, 0, 1 )
+
+[connection signal="pressed" from="dis" to="." method="_on_dis_pressed"]
+[connection signal="pressed" from="agr" to="." method="_on_agr_pressed"]
