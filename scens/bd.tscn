@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=2]
+[gd_scene load_steps=13 format=2]
 
 [ext_resource path="res://Charito.ttf" type="DynamicFontData" id=1]
 [ext_resource path="res://uv ui idc/blestki2.png" type="Texture" id=2]
@@ -25,6 +25,9 @@ frame_1/delay_sec = 0.0
 [sub_resource type="RectangleShape2D" id=5]
 extents = Vector2( 268.5, 503 )
 
+[sub_resource type="RectangleShape2D" id=7]
+extents = Vector2( 313.25, 31 )
+
 [node name="bd" type="Node2D"]
 script = ExtResource( 7 )
 
@@ -35,13 +38,25 @@ texture = ExtResource( 6 )
 
 [node name="Label" type="Label" parent="."]
 modulate = Color( 1, 1, 1, 0 )
-margin_left = 35.0
-margin_top = 777.0
-margin_right = 804.0
-margin_bottom = 858.0
+margin_left = 50.0
+margin_top = 750.0
+margin_right = 761.0
+margin_bottom = 879.0
 custom_colors/font_color = Color( 0, 0, 0, 1 )
 custom_fonts/font = SubResource( 3 )
 text = "You're mine!!"
+align = 1
+valign = 1
+
+[node name="Label2" type="Label" parent="."]
+modulate = Color( 1, 1, 1, 0 )
+margin_left = 1184.0
+margin_top = 750.0
+margin_right = 1895.0
+margin_bottom = 879.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 3 )
+text = "WTF BRO"
 align = 1
 valign = 1
 
@@ -56,8 +71,6 @@ shape = SubResource( 6 )
 position = Vector2( 893, 363 )
 texture = ExtResource( 5 )
 
-[node name="Tween" type="Tween" parent="KinematicBody2D"]
-
 [node name="TextureRect2" type="TextureRect" parent="."]
 margin_left = 591.0
 margin_top = 23.0
@@ -71,4 +84,13 @@ texture = SubResource( 2 )
 position = Vector2( 888, 581 )
 shape = SubResource( 5 )
 
+[node name="Tween" type="Tween" parent="."]
+
+[node name="Area22" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area22"]
+position = Vector2( 305.75, 1051 )
+shape = SubResource( 7 )
+
 [connection signal="body_exited" from="Area2D" to="." method="_on_Area2D_body_exited"]
+[connection signal="body_entered" from="Area22" to="." method="_on_Area22_body_entered"]
