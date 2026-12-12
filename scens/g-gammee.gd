@@ -12,20 +12,22 @@ func _ready():
 	$"mes-port/Label".text = "So silly darling"
 	$"mes-port/AnimatedSprite".play("say")
 	yield(get_tree().create_timer(3.0), "timeout")
-	$"mes-port/AnimatedSprite".play("irritated")
 	$"mes-port/Label".text = "Come here!1!"
+	yield(get_tree().create_timer(3.0), "timeout")
+	$"mes-port/Label".text = ""
+	$"mes-port/AnimatedSprite".play("irritated")
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 #func _process(delta):
 #	pass
 
 
 func _on_Area2D_body_entered(body):
-	$playr.position = Vector2(200, 450)
+	yield(get_tree(), "physics_frame")
+	$osi.position = Vector2(200, 450)
 
 
-func _on_Area2D_body_exited(body):
-	$playr.set_physics_process(true)
 
 
 func _on_Area2D2_body_entered(body):
-	$playr.position = Vector2(1100, 450)
+	yield(get_tree(), "physics_frame")
+	$osi.position = Vector2(1100, 450)
