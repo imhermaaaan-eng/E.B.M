@@ -8,17 +8,24 @@ var velocity = Vector2.ZERO
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	pass # Replace with function body.
-
-
+	yield(get_tree().create_timer(2.0), "timeout")
+	$"mes-port/Label".text = "So silly darling"
+	$"mes-port/AnimatedSprite".play("say")
+	yield(get_tree().create_timer(3.0), "timeout")
+	$"mes-port/AnimatedSprite".play("irritated")
+	$"mes-port/Label".text = "Come here!1!"
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 #func _process(delta):
 #	pass
 
 
 func _on_Area2D_body_entered(body):
-	$playr.set_physics_process(false)
+	$playr.position = Vector2(200, 450)
 
 
 func _on_Area2D_body_exited(body):
 	$playr.set_physics_process(true)
+
+
+func _on_Area2D2_body_entered(body):
+	$playr.position = Vector2(1100, 450)

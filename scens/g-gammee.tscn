@@ -1,4 +1,4 @@
-[gd_scene load_steps=13 format=2]
+[gd_scene load_steps=19 format=2]
 
 [ext_resource path="res://sprits/bg/njbg3.png" type="Texture" id=1]
 [ext_resource path="res://sprits/bg/njbg.png" type="Texture" id=2]
@@ -8,6 +8,11 @@
 [ext_resource path="res://scens/g-gammee.gd" type="Script" id=6]
 [ext_resource path="res://sprits/messir/mes-calm.png" type="Texture" id=7]
 [ext_resource path="res://sprits/messir/mes-calm2.png" type="Texture" id=8]
+[ext_resource path="res://sprits/messir/mes-say2.png" type="Texture" id=9]
+[ext_resource path="res://sprits/messir/mes-say.png" type="Texture" id=10]
+[ext_resource path="res://Charito.ttf" type="DynamicFontData" id=11]
+[ext_resource path="res://sprits/messir/mes-idk2.png" type="Texture" id=12]
+[ext_resource path="res://sprits/messir/mes-idk.png" type="Texture" id=13]
 
 [sub_resource type="AnimatedTexture" id=1]
 flags = 4
@@ -26,7 +31,21 @@ animations = [ {
 "loop": true,
 "name": "calm",
 "speed": 1.0
+}, {
+"frames": [ ExtResource( 12 ), ExtResource( 13 ) ],
+"loop": true,
+"name": "irritated",
+"speed": 1.0
+}, {
+"frames": [ ExtResource( 9 ), ExtResource( 10 ) ],
+"loop": true,
+"name": "say",
+"speed": 3.0
 } ]
+
+[sub_resource type="DynamicFont" id=5]
+size = 33
+font_data = ExtResource( 11 )
 
 [sub_resource type="RectangleShape2D" id=4]
 extents = Vector2( 7.5, 555.5 )
@@ -47,11 +66,12 @@ position = Vector2( 180, 450 )
 script = ExtResource( 5 )
 
 [node name="Sprite" type="Sprite" parent="playr"]
-position = Vector2( -2, 2.19345e-05 )
+position = Vector2( -2, 0 )
 scale = Vector2( 0.31, 0.31 )
 texture = ExtResource( 3 )
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="playr"]
+visible = false
 position = Vector2( -2, 0 )
 shape = SubResource( 2 )
 
@@ -70,11 +90,28 @@ frames = SubResource( 3 )
 animation = "calm"
 playing = true
 
+[node name="Label" type="Label" parent="mes-port"]
+margin_left = 19.0
+margin_top = 724.0
+margin_right = 658.0
+margin_bottom = 790.0
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+custom_fonts/font = SubResource( 5 )
+align = 1
+valign = 1
+
 [node name="Area2D" type="Area2D" parent="."]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
 position = Vector2( -2.5, 545.5 )
 shape = SubResource( 4 )
 
+[node name="Area2D2" type="Area2D" parent="."]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Area2D2"]
+position = Vector2( 1256, 541 )
+shape = SubResource( 4 )
+
 [connection signal="body_entered" from="Area2D" to="." method="_on_Area2D_body_entered"]
 [connection signal="body_exited" from="Area2D" to="." method="_on_Area2D_body_exited"]
+[connection signal="body_entered" from="Area2D2" to="." method="_on_Area2D2_body_entered"]
