@@ -22,12 +22,10 @@ func _ready():
 
 
 func _on_Area2D_body_entered(body):
-	yield(get_tree(), "physics_frame")
 	$osi.position = Vector2(200, 450)
 
 
 
 
 func _on_Area2D2_body_entered(body):
-	yield(get_tree(), "physics_frame")
 	$osi.position = Vector2(1100, 450)

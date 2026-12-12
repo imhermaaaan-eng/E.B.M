@@ -98,19 +98,16 @@ shape = SubResource( 4 )
 position = Vector2( 1256, 541 )
 shape = SubResource( 4 )
 
-[node name="osi" type="Node2D" parent="."]
-position = Vector2( 258, 295 )
-
-[node name="playr" type="KinematicBody2D" parent="osi"]
-position = Vector2( 81, 57 )
+[node name="playr" type="KinematicBody2D" parent="."]
+position = Vector2( 339, 352 )
 script = ExtResource( 5 )
 
-[node name="Sprite" type="Sprite" parent="osi/playr"]
+[node name="Sprite" type="Sprite" parent="playr"]
 position = Vector2( -2, 0 )
 scale = Vector2( 0.31, 0.31 )
 texture = ExtResource( 3 )
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="osi/playr"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="playr"]
 position = Vector2( -2, 0 )
 shape = SubResource( 2 )
 
