@@ -27,7 +27,9 @@ func _on_dis_pressed():
 	$agr
 	$AnimatedSprite.play("SM")
 	$Label.text = ".....OKAY"
-	yield(get_tree().create_timer(1.0), "timeout")
+	yield(get_tree().create_timer(2.0), "timeout")
+	$AnimatedSprite.play("idc")
+	$ColorRect2.visible = true
 	$Tween.interpolate_property($ColorRect2, "modulate:a", 0, 1, 3.0)
 	$Tween.start()
 func _on_agr_pressed():
@@ -35,7 +37,7 @@ func _on_agr_pressed():
 	$Label.text = "Smart choise!))"
 	$ColorRect2.visible = true
 	yield(get_tree().create_timer(1.0), "timeout")
-	$AnimatedSprite.play("calm")
+	$AnimatedSprite.play("idc")
 	$Tween.interpolate_property($ColorRect2, "modulate:a", 0, 1, 3.0)
 	$Tween.start()
 	yield(get_tree().create_timer(2.0), "timeout")

@@ -1,4 +1,4 @@
-[gd_scene load_steps=15 format=2]
+[gd_scene load_steps=17 format=2]
 
 [ext_resource path="res://FINAL GMAE(ALMOST).gd" type="Script" id=1]
 [ext_resource path="res://sprits/messir/mes-say.png" type="Texture" id=2]
@@ -11,6 +11,8 @@
 [ext_resource path="res://uv ui idc/buttms/third2.png" type="Texture" id=9]
 [ext_resource path="res://sprits/messir/mes-calm.png" type="Texture" id=10]
 [ext_resource path="res://sprits/messir/mes-calm2.png" type="Texture" id=11]
+[ext_resource path="res://sprits/messir/mes-idk2.png" type="Texture" id=12]
+[ext_resource path="res://sprits/messir/mes-idk.png" type="Texture" id=13]
 
 [sub_resource type="SpriteFrames" id=1]
 animations = [ {
@@ -27,6 +29,11 @@ animations = [ {
 "frames": [ ExtResource( 3 ), ExtResource( 4 ) ],
 "loop": true,
 "name": "default",
+"speed": 1.0
+}, {
+"frames": [ ExtResource( 12 ), ExtResource( 13 ) ],
+"loop": true,
+"name": "idc",
 "speed": 1.0
 } ]
 
@@ -47,7 +54,8 @@ margin_bottom = 1091.0
 color = Color( 0, 0, 0, 1 )
 
 [node name="AnimatedSprite" type="AnimatedSprite" parent="."]
-position = Vector2( 935, 571 )
+position = Vector2( 937, 587.5 )
+scale = Vector2( 1.08, 1.04125 )
 frames = SubResource( 1 )
 playing = true
 
@@ -111,7 +119,7 @@ valign = 1
 
 [node name="ColorRect2" type="ColorRect" parent="."]
 visible = false
-self_modulate = Color( 1, 1, 1, 0 )
+modulate = Color( 1, 1, 1, 0 )
 margin_right = 1930.0
 margin_bottom = 1091.0
 color = Color( 0, 0, 0, 1 )
