@@ -180,10 +180,10 @@ frames = SubResource( 2 )
 playing = true
 
 [node name="TextureButton" type="TextureButton" parent="."]
-margin_left = 912.0
-margin_top = 141.0
-margin_right = 1675.0
-margin_bottom = 1149.0
+margin_left = 1017.0
+margin_top = 174.0
+margin_right = 1623.0
+margin_bottom = 971.0
 texture_normal = SubResource( 3 )
 expand = true
 
