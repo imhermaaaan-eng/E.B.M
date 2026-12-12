@@ -1,4 +1,4 @@
-[gd_scene load_steps=20 format=2]
+[gd_scene load_steps=19 format=2]
 
 [ext_resource path="res://sprits/bg/njbg3.png" type="Texture" id=1]
 [ext_resource path="res://sprits/bg/njbg.png" type="Texture" id=2]
@@ -13,7 +13,6 @@
 [ext_resource path="res://Charito.ttf" type="DynamicFontData" id=11]
 [ext_resource path="res://sprits/messir/mes-idk2.png" type="Texture" id=12]
 [ext_resource path="res://sprits/messir/mes-idk.png" type="Texture" id=13]
-[ext_resource path="res://scens/osi.gd" type="Script" id=14]
 
 [sub_resource type="AnimatedTexture" id=1]
 flags = 4
@@ -101,10 +100,9 @@ shape = SubResource( 4 )
 
 [node name="osi" type="Node2D" parent="."]
 position = Vector2( 258, 295 )
-script = ExtResource( 14 )
 
 [node name="playr" type="KinematicBody2D" parent="osi"]
-position = Vector2( 86, 79 )
+position = Vector2( 81, 57 )
 script = ExtResource( 5 )
 
 [node name="Sprite" type="Sprite" parent="osi/playr"]
@@ -113,7 +111,6 @@ scale = Vector2( 0.31, 0.31 )
 texture = ExtResource( 3 )
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="osi/playr"]
-visible = false
 position = Vector2( -2, 0 )
 shape = SubResource( 2 )
 
