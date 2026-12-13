@@ -8,25 +8,24 @@ var velocity = Vector2.ZERO
 
 # Called when the node enters the scene tree for the first time.
 
-func _process(delta):
-	$Sprite.rotation_degrees += 360 * delta
+
 
 func _physics_process(delta):
+	velocity = Vector2.ZERO
 	if Input.is_action_pressed("lefft!"):
 		velocity.x = -300
 	elif Input.is_action_pressed("rright"):
 		velocity.x = 300
-	else:
-		velocity.x = 0
 	if Input.is_action_pressed("rotatte-up"):
 		velocity.y = -300
 	elif Input.is_action_pressed("rottate-down"):
 		velocity.y = 300
-	else:
-		velocity.y = 0
+	if $"../mes-port/AnimatedSprite2".animation == "чсчс" and $"../mes-port/AnimatedSprite2".is_playing():
+		velocity *= 2
 	if velocity.x != 0:
 		$Sprite.rotation_degrees += 360 * delta
 	velocity = move_and_slide(velocity)
+
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 #func _process(delta):

@@ -1,4 +1,4 @@
-[gd_scene load_steps=47 format=2]
+[gd_scene load_steps=74 format=2]
 
 [ext_resource path="res://sprits/bg/njbg3.png" type="Texture" id=1]
 [ext_resource path="res://sprits/bg/njbg.png" type="Texture" id=2]
@@ -27,6 +27,18 @@
 [ext_resource path="res://uv ui idc/FLYTHINGS/znak.png" type="Texture" id=25]
 [ext_resource path="res://uv ui idc/FLYTHINGS/znak2.png" type="Texture" id=26]
 [ext_resource path="res://scens/znak-fpll.gd" type="Script" id=27]
+[ext_resource path="res://scens/chfol.gd" type="Script" id=28]
+[ext_resource path="res://uv ui idc/FLYTHINGS/thing.png" type="Texture" id=29]
+[ext_resource path="res://uv ui idc/FLYTHINGS/thing2.png" type="Texture" id=30]
+[ext_resource path="res://uv ui idc/FLYTHINGS/thing-м.png" type="Texture" id=31]
+[ext_resource path="res://scens/fg.gd" type="Script" id=32]
+[ext_resource path="res://scens/fgfdg.gd" type="Script" id=33]
+[ext_resource path="res://scens/gfdg.gd" type="Script" id=34]
+[ext_resource path="res://sprits/messir/mes-OMG3-te.png" type="Texture" id=35]
+[ext_resource path="res://sprits/messir/mes-OMG3.png" type="Texture" id=36]
+[ext_resource path="res://sprits/messir/mes-OMG2.png" type="Texture" id=37]
+[ext_resource path="res://sprits/messir/mes-OMG.png" type="Texture" id=38]
+[ext_resource path="res://scens/grgfdg.gd" type="Script" id=39]
 
 [sub_resource type="AnimatedTexture" id=1]
 flags = 4
@@ -115,8 +127,84 @@ frame_0/texture = ExtResource( 25 )
 frame_1/texture = ExtResource( 26 )
 frame_1/delay_sec = 0.0
 
+[sub_resource type="Curve2D" id=20]
+_data = {
+"points": PoolVector2Array( 0, 0, 0, 0, 1477, 868, 0, 0, 0, 0, 1397, 887, 0, 0, 0, 0, 1286, 981, 0, 0, 0, 0, 1148, 793, 0, 0, 0, 0, 1021, 1005, 0, 0, 0, 0, 900, 470, 0, 0, 0, 0, 713, 978, 0, 0, 0, 0, 609, 228, 0, 0, 0, 0, 439, 865, 0, 0, 0, 0, 301, 270, 0, 0, 0, 0, 225, 774, 0, 0, 0, 0, 60, 185, 0, 0, 0, 0, -41, 833, 0, 0, 0, 0, 1068, 123, 0, 0, 0, 0, -274, 118, 0, 0, 0, 0, 1290, 1035, 0, 0, 0, 0, -118, 983 )
+}
+
+[sub_resource type="AnimatedTexture" id=21]
+flags = 4
+frames = 2
+frame_0/texture = ExtResource( 15 )
+frame_1/texture = ExtResource( 17 )
+frame_1/delay_sec = 0.0
+
+[sub_resource type="Curve2D" id=23]
+_data = {
+"points": PoolVector2Array( 0, 0, 0, 0, 1531, 88, 0, 0, 0, 0, 1330, 165, 0, 0, 0, 0, 1282, 309, 0, 0, 0, 0, 1131, 352, 0, 0, 0, 0, 632, 370, 0, 0, 0, 0, 311, 268, 0, 0, 0, 0, 88, 274, 0, 0, 0, 0, -175, 251 )
+}
+
+[sub_resource type="AnimatedTexture" id=24]
+flags = 4
+frames = 2
+frame_0/texture = ExtResource( 20 )
+frame_1/texture = ExtResource( 19 )
+frame_1/delay_sec = 0.0
+
+[sub_resource type="RectangleShape2D" id=25]
+extents = Vector2( 57, 26.5 )
+
+[sub_resource type="Curve2D" id=26]
+_data = {
+"points": PoolVector2Array( 0, 0, 0, 0, 1714, 128, 0, 0, 0, 0, 1692, 224, 0, 0, 0, 0, 1586, 378, 0, 0, 0, 0, 1362, 428, 0, 0, 0, 0, 1160, 426, 0, 0, 0, 0, 870, 436, 0, 0, 0, 0, 628, 428, 0, 0, 0, 0, 426, 442, 0, 0, 0, 0, 284, 532, 0, 0, 0, 0, 126, 488, 0, 0, 0, 0, 4, 464, 0, 0, 0, 0, -72, 446 )
+}
+
+[sub_resource type="AnimatedTexture" id=27]
+flags = 4
+frames = 2
+frame_0/texture = ExtResource( 22 )
+frame_1/texture = ExtResource( 23 )
+frame_1/delay_sec = 0.0
+
+[sub_resource type="CircleShape2D" id=28]
+radius = 44.0454
+
+[sub_resource type="Curve2D" id=29]
+_data = {
+"points": PoolVector2Array(  )
+}
+
+[sub_resource type="AnimatedTexture" id=30]
+flags = 4
+frames = 2
+frame_0/texture = ExtResource( 25 )
+frame_1/texture = ExtResource( 26 )
+frame_1/delay_sec = 0.0
+
+[sub_resource type="Curve2D" id=31]
+_data = {
+"points": PoolVector2Array( 0, 0, 0, 0, 1619, 49, 0, 0, 0, 0, 1613, 96, 0, 0, 0, 0, 1538, 172, 0, 0, 0, 0, 1405, 174, 0, 0, 0, 0, 1237, 143, 0, 0, 0, 0, 1118, 102, 0, 0, 0, 0, 837, 141, 0, 0, 0, 0, 668, 182, 0, 0, 0, 0, 576, 364, 0, 0, 0, 0, 623, 516, 0, 0, 0, 0, 750, 736, 0, 0, 0, 0, 1075, 673, 0, 0, 0, 0, 1116, 518, 0, 0, 0, 0, 1052, 426, 0, 0, 0, 0, 868, 303, 0, 0, 0, 0, 668, 265, 0, 0, 0, 0, 489, 198, 0, 0, 0, 0, 295, 227, 0, 0, 0, 0, 102, 288, 0, 0, 0, 0, 40, 455, 0, 0, 0, 0, 132, 669, 0, 0, 0, 0, 527, 594, 0, 0, 0, 0, 572, 422, 0, 0, 0, 0, 455, 344, 0, 0, 0, 0, 486, 289, 0, 0, 0, 0, 659, 264, 0, 0, 0, 0, 823, 215, 0, 0, 0, 0, 901, 387, 0, 0, 0, 0, 907, 538, 0, 0, 0, 0, 1043, 594, 0, 0, 0, 0, 1236, 548, 0, 0, 0, 0, 1326, 454, 0, 0, 0, 0, 1424, 337, 0, 0, 0, 0, 1545, 267, 0, 0, 0, 0, 1676, 183, 0, 0, 0, 0, 1725, 119, 0, 0, 0, 0, 1663, 84, 0, 0, 0, 0, 1628, 63 )
+}
+
+[sub_resource type="DynamicFont" id=32]
+size = 15
+font_data = ExtResource( 11 )
+
+[sub_resource type="RectangleShape2D" id=33]
+extents = Vector2( 62, 18 )
+
 [sub_resource type="SpriteFrames" id=3]
 animations = [ {
+"frames": [ ExtResource( 37 ), ExtResource( 38 ) ],
+"loop": true,
+"name": "an-s",
+"speed": 2.0
+}, {
+"frames": [ ExtResource( 35 ), ExtResource( 36 ) ],
+"loop": true,
+"name": "an-tell",
+"speed": 5.0
+}, {
 "frames": [ ExtResource( 8 ), ExtResource( 7 ) ],
 "loop": true,
 "name": "calm",
@@ -135,6 +223,23 @@ animations = [ {
 
 [sub_resource type="DynamicFont" id=5]
 size = 33
+font_data = ExtResource( 11 )
+
+[sub_resource type="SpriteFrames" id=22]
+animations = [ {
+"frames": [ ExtResource( 29 ) ],
+"loop": true,
+"name": "default",
+"speed": 5.0
+}, {
+"frames": [ ExtResource( 31 ) ],
+"loop": true,
+"name": "чсчс",
+"speed": 5.0
+} ]
+
+[sub_resource type="DynamicFont" id=34]
+size = 44
 font_data = ExtResource( 11 )
 
 [node name="g-gammee" type="Node2D"]
@@ -235,7 +340,8 @@ shape = SubResource( 11 )
 curve = SubResource( 12 )
 
 [node name="Follow-chair2" type="PathFollow2D" parent="chair2"]
-position = Vector2( 1432, 575 )
+position = Vector2( 1429, 579 )
+rotation = -1.22898
 loop = false
 script = ExtResource( 21 )
 
@@ -258,7 +364,8 @@ shape = SubResource( 14 )
 curve = SubResource( 15 )
 
 [node name="shest-follow" type="PathFollow2D" parent="shesterenki"]
-position = Vector2( 1756, 538 )
+position = Vector2( 1758, 538 )
+rotation = 3.06482
 loop = false
 script = ExtResource( 24 )
 
@@ -281,7 +388,9 @@ shape = SubResource( 17 )
 curve = SubResource( 18 )
 
 [node name="znak-fpll" type="PathFollow2D" parent="znak"]
-position = Vector2( 1746, 318 )
+position = Vector2( 1747, 314 )
+rotation = 1.81006
+loop = false
 script = ExtResource( 27 )
 
 [node name="TextureRect" type="TextureRect" parent="znak/znak-fpll"]
@@ -299,11 +408,143 @@ position = Vector2( -4, -24 )
 position = Vector2( 26, -8 )
 polygon = PoolVector2Array( 36, 31, -23, 137, 88, 141 )
 
+[node name="ch2" type="Path2D" parent="."]
+curve = SubResource( 20 )
+
+[node name="chfol" type="PathFollow2D" parent="ch2"]
+position = Vector2( 1477, 868 )
+rotation = 2.90841
+loop = false
+script = ExtResource( 28 )
+
+[node name="TextureRect" type="TextureRect" parent="ch2/chfol"]
+margin_left = 2.0
+margin_top = 1.0
+margin_right = 134.0
+margin_bottom = 137.0
+texture = SubResource( 21 )
+expand = true
+
+[node name="arch2" type="Area2D" parent="ch2/chfol/TextureRect"]
+position = Vector2( -10, 84 )
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="ch2/chfol/TextureRect/arch2"]
+position = Vector2( 8, -84 )
+polygon = PoolVector2Array( 27, 55, 23, 121, 34, 120, 41, 85, 41, 133, 63, 137, 70, 121, 119, 133, 131, 17, 79, -5, 64, 44 )
+
+[node name="Tween" type="Tween" parent="."]
+
+[node name="gergr" type="Path2D" parent="."]
+curve = SubResource( 23 )
+
+[node name="fg" type="PathFollow2D" parent="gergr"]
+position = Vector2( 1531, 88 )
+rotation = 2.77578
+loop = false
+script = ExtResource( 32 )
+
+[node name="TextureRect" type="TextureRect" parent="gergr/fg"]
+margin_left = 11.0
+margin_top = -51.0
+margin_right = 126.0
+margin_bottom = 66.0
+texture = SubResource( 24 )
+expand = true
+
+[node name="gregre" type="Area2D" parent="gergr/fg/TextureRect"]
+position = Vector2( -13, 58 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="gergr/fg/TextureRect/gregre"]
+position = Vector2( 71, 2 )
+shape = SubResource( 25 )
+
+[node name="Path2D2" type="Path2D" parent="."]
+curve = SubResource( 26 )
+
+[node name="fgfdg" type="PathFollow2D" parent="Path2D2"]
+position = Vector2( 1714, 128 )
+rotation = 1.79611
+loop = false
+script = ExtResource( 33 )
+
+[node name="TextureRect" type="TextureRect" parent="Path2D2/fgfdg"]
+margin_left = 14.0
+margin_top = -1.0
+margin_right = 103.0
+margin_bottom = 91.0
+texture = SubResource( 27 )
+expand = true
+
+[node name="gfdg" type="Area2D" parent="Path2D2/fgfdg/TextureRect"]
+position = Vector2( 44, 21 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Path2D2/fgfdg/TextureRect/gfdg"]
+position = Vector2( 0, 25 )
+shape = SubResource( 28 )
+
+[node name="Path2D3" type="Path2D" parent="."]
+curve = SubResource( 29 )
+
+[node name="gfdg" type="PathFollow2D" parent="Path2D3"]
+position = Vector2( 1779, 74 )
+loop = false
+script = ExtResource( 34 )
+
+[node name="TextureRect" type="TextureRect" parent="Path2D3/gfdg"]
+margin_left = 54.0
+margin_top = 7.0
+margin_right = 175.0
+margin_bottom = 117.0
+texture = SubResource( 30 )
+expand = true
+
+[node name="fgfdsg" type="Area2D" parent="Path2D3/gfdg/TextureRect"]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Path2D3/gfdg/TextureRect/fgfdsg"]
+polygon = PoolVector2Array( -1, 105, 62, -3, 121, 108 )
+
+[node name="TextureButton" type="TextureButton" parent="Path2D3/gfdg"]
+margin_right = 40.0
+margin_bottom = 40.0
+
+[node name="Path2D4" type="Path2D" parent="."]
+curve = SubResource( 31 )
+
+[node name="grgfdg" type="PathFollow2D" parent="Path2D4"]
+position = Vector2( 1619, 49 )
+rotation = 1.69778
+script = ExtResource( 39 )
+
+[node name="TextureButton" type="TextureButton" parent="Path2D4/grgfdg"]
+margin_right = 133.0
+margin_bottom = 40.0
+texture_normal = ExtResource( 16 )
+expand = true
+
+[node name="Label" type="Label" parent="Path2D4/grgfdg/TextureButton"]
+margin_left = -18.0
+margin_top = 1.0
+margin_right = 153.0
+margin_bottom = 39.0
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+custom_fonts/font = SubResource( 32 )
+text = "YOU NOOb"
+align = 1
+valign = 1
+
+[node name="teryrg" type="Area2D" parent="Path2D4/grgfdg/TextureButton"]
+position = Vector2( 23, 11 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Path2D4/grgfdg/TextureButton/teryrg"]
+position = Vector2( 44, 8 )
+shape = SubResource( 33 )
+
 [node name="mes-port" type="TextureRect" parent="."]
 margin_left = 1255.0
 margin_top = -9.0
 margin_right = 1926.0
 margin_bottom = 1084.0
+rect_pivot_offset = Vector2( 5, 0 )
 texture = ExtResource( 4 )
 expand = true
 
@@ -323,6 +564,36 @@ custom_colors/font_color = Color( 1, 1, 1, 1 )
 custom_fonts/font = SubResource( 5 )
 align = 1
 valign = 1
+autowrap = true
+
+[node name="TextureRect2" type="TextureRect" parent="mes-port"]
+modulate = Color( 1, 1, 1, 0 )
+margin_left = 434.0
+margin_top = 1025.0
+margin_right = 489.0
+margin_bottom = 1080.0
+texture = ExtResource( 30 )
+expand = true
+
+[node name="AnimatedSprite2" type="AnimatedSprite" parent="mes-port"]
+modulate = Color( 1, 1, 1, 0 )
+position = Vector2( 329, 933 )
+scale = Vector2( 0.6075, 0.58 )
+frames = SubResource( 22 )
+
+[node name="ColorRect" type="ColorRect" parent="."]
+visible = false
+modulate = Color( 1, 1, 1, 0 )
+margin_right = 2008.0
+margin_bottom = 1137.0
+color = Color( 0, 0, 0, 1 )
+
+[node name="Label" type="Label" parent="ColorRect"]
+margin_right = 40.0
+margin_bottom = 14.0
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+custom_fonts/font = SubResource( 34 )
+text = "you won!!!"
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_Area2D_body_entered"]
 [connection signal="body_exited" from="Area2D" to="." method="_on_Area2D_body_exited"]
@@ -332,3 +603,8 @@ valign = 1
 [connection signal="body_entered" from="chair2/Follow-chair2/TextureRect/Area-ch2" to="." method="_on_Areach2_body_entered"]
 [connection signal="body_entered" from="shesterenki/shest-follow/TextureRect/Area-shesterenok" to="." method="_on_Areashesterenok_body_entered"]
 [connection signal="body_entered" from="znak/znak-fpll/TextureRect/znak-area" to="." method="_on_znakarea_body_entered"]
+[connection signal="body_entered" from="ch2/chfol/TextureRect/arch2" to="." method="_on_arch2_body_entered"]
+[connection signal="body_entered" from="gergr/fg/TextureRect/gregre" to="." method="_on_gregre_body_entered"]
+[connection signal="body_entered" from="Path2D2/fgfdg/TextureRect/gfdg" to="." method="_on_gfdg_body_entered"]
+[connection signal="body_entered" from="Path2D3/gfdg/TextureRect/fgfdsg" to="." method="_on_fgfdsg_body_entered"]
+[connection signal="body_entered" from="Path2D4/grgfdg/TextureButton/teryrg" to="." method="_on_teryrg_body_entered"]

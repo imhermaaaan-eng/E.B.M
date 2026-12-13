@@ -23,5 +23,5 @@ func _ready():
 
 func _on_replay_pressed():
 	yield(get_tree().create_timer(1.0), "timeout")
-	get_tree().change_scene("res://scens/menu.tscn")
+	get_tree().change_scene("res://scens/g-gammee.tscn")
 
