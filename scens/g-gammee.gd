@@ -11,7 +11,7 @@ func _ready():
 	yield(get_tree().create_timer(2.0), "timeout")
 	$"mes-port/Label".text = "So silly darling"
 	$"mes-port/AnimatedSprite".play("say")
-	yield(get_tree().create_timer(3.0), "timeout")
+	yield(get_tree().create_timer(5.0), "timeout")
 	$"mes-port/Label".text = "Come here!1!"
 	yield(get_tree().create_timer(3.0), "timeout")
 	$"mes-port/Label".text = ""
