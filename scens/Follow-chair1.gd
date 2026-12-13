@@ -10,11 +10,11 @@ extends PathFollow2D
 
 func _ready():
 	set_process(false)
-	yield(get_tree().create_timer(13.0), "timeout")
+	yield(get_tree().create_timer(16.0), "timeout")
 	set_process(true)
 
 func _process(delta):
-	offset += 200 * delta
+	offset += 350 * delta
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 #func _process(delta):
 #	pass
