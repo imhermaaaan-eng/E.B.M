@@ -102,6 +102,7 @@ shape = SubResource( 2 )
 curve = SubResource( 6 )
 
 [node name="PathFollow2D" type="PathFollow2D" parent="Path2D"]
+cubic_interp = false
 script = ExtResource( 14 )
 
 [node name="TextureButton" type="TextureButton" parent="Path2D/PathFollow2D"]

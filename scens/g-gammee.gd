@@ -9,7 +9,7 @@ var velocity = Vector2.ZERO
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	yield(get_tree().create_timer(2.0), "timeout")
-	$"mes-port/Label".text = "So silly darling"
+	$"mes-port/Label".text = "Dont be silly darling"
 	$"mes-port/AnimatedSprite".play("say")
 	yield(get_tree().create_timer(5.0), "timeout")
 	$"mes-port/Label".text = "Come here!1!"
