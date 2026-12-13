@@ -22,9 +22,9 @@ func _physics_process(delta):
 	if !Input.is_action_pressed("lefft!") and !Input.is_action_pressed("rright"):
 		velocity.x = 0
 	if Input.is_action_pressed("rotatte-up"):
-		velocity.y = 200
-	elif Input.is_action_pressed("rotatte-down"):
 		velocity.y = -200
+	elif Input.is_action_pressed("rotatte-down"):
+		velocity.y = 200
 	else:
 		velocity.y = 0
 	if !Input.is_action_pressed("rotatte-up") and !Input.is_action_pressed("rotatte-down"):
