@@ -37,6 +37,8 @@ func _on_AreaButton_body_entered(body):
 	$"mes-port/Label".text = "Oh? Really?"
 	yield(get_tree().create_timer(3.0), "timeout")
 	$"mes-port/Label".text = "Take this"
+	yield(get_tree().create_timer(3.0), "timeout")
+	$"mes-port/AnimatedSprite".play("irritated")
 
 
 func _on_Areach1_body_entered(body):
@@ -45,5 +47,15 @@ func _on_Areach1_body_entered(body):
 
 
 func _on_Areach2_body_entered(body):
+	set_physics_process(false)
+	get_tree().change_scene("res://scens/dead.tscn")
+
+
+func _on_Areashesterenok_body_entered(body):
+	set_physics_process(false)
+	get_tree().change_scene("res://scens/dead.tscn")
+
+
+func _on_znakarea_body_entered(body):
 	set_physics_process(false)
 	get_tree().change_scene("res://scens/dead.tscn")
