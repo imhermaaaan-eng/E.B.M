@@ -1,4 +1,4 @@
-[gd_scene load_steps=24 format=2]
+[gd_scene load_steps=30 format=2]
 
 [ext_resource path="res://sprits/bg/njbg3.png" type="Texture" id=1]
 [ext_resource path="res://sprits/bg/njbg.png" type="Texture" id=2]
@@ -14,7 +14,10 @@
 [ext_resource path="res://sprits/messir/mes-idk2.png" type="Texture" id=12]
 [ext_resource path="res://sprits/messir/mes-idk.png" type="Texture" id=13]
 [ext_resource path="res://scens/PathFollow2D.gd" type="Script" id=14]
+[ext_resource path="res://uv ui idc/FLYTHINGS/CHAIR.png" type="Texture" id=15]
 [ext_resource path="res://uv ui idc/buttms/first1.png" type="Texture" id=16]
+[ext_resource path="res://uv ui idc/FLYTHINGS/CHAIR2.png" type="Texture" id=17]
+[ext_resource path="res://scens/Follow-chair1.gd" type="Script" id=18]
 
 [sub_resource type="AnimatedTexture" id=1]
 flags = 4
@@ -41,6 +44,23 @@ font_data = ExtResource( 11 )
 
 [sub_resource type="RectangleShape2D" id=8]
 extents = Vector2( 112, 38 )
+
+[sub_resource type="Curve2D" id=9]
+_data = {
+"points": PoolVector2Array( 0, 0, 0, 0, 1610, 257, 0, 0, 0, 0, 1598, 271, 0, 0, 0, 0, 1582, 279, 0, 0, 0, 0, 1547, 307, 0, 0, 0, 0, 1504, 335, 0, 0, 0, 0, 1455, 346, 0, 0, 0, 0, 1385, 350, 0, 0, 0, 0, 1349, 328, 0, 0, 0, 0, 1315, 284, 0, 0, 0, 0, 1255, 236, 0, 0, 0, 0, 1236, 216, 0, 0, 0, 0, 1206, 191, 0, 0, 0, 0, 1165, 166, 0, 0, 0, 0, 1125, 160, 0, 0, 0, 0, 1083, 195, 0, 0, 0, 0, 589, 397, 0, 0, 0, 0, 397, 544, 0, 0, 0, 0, 364, 609, 0, 0, 0, 0, 218, 629, 0, 0, 0, 0, 73, 580, 0, 0, 0, 0, -69, 541, 0, 0, 0, 0, -212, 496 )
+}
+
+[sub_resource type="AnimatedTexture" id=10]
+flags = 4
+frames = 2
+fps = 2.0
+frame_0/texture = ExtResource( 15 )
+frame_1/texture = ExtResource( 17 )
+frame_1/delay_sec = 0.0
+
+[sub_resource type="CapsuleShape2D" id=11]
+radius = 64.0
+height = 32.0
 
 [sub_resource type="SpriteFrames" id=3]
 animations = [ {
@@ -69,8 +89,8 @@ script = ExtResource( 6 )
 
 [node name="bg" type="TextureRect" parent="."]
 margin_left = -10.0
-margin_top = -2.0
-margin_right = 1916.0
+margin_top = -4.0
+margin_right = 1925.0
 margin_bottom = 1083.0
 texture = SubResource( 1 )
 expand = true
@@ -105,7 +125,7 @@ position = Vector2( -1, 0 )
 curve = SubResource( 6 )
 
 [node name="PathFollow2D" type="PathFollow2D" parent="Path2D"]
-position = Vector2( 1349, 399 )
+position = Vector2( 1348, 402 )
 rotate = false
 script = ExtResource( 14 )
 
@@ -134,6 +154,29 @@ position = Vector2( 9, -1 )
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Path2D/PathFollow2D/TextureButton/AreaButton"]
 position = Vector2( 108, 41 )
 shape = SubResource( 8 )
+
+[node name="chair1" type="Path2D" parent="."]
+curve = SubResource( 9 )
+
+[node name="Follow-chair1" type="PathFollow2D" parent="chair1"]
+position = Vector2( 1610, 257 )
+rotation = 2.27937
+loop = false
+script = ExtResource( 18 )
+
+[node name="TextureRect" type="TextureRect" parent="chair1/Follow-chair1"]
+margin_left = 1.0
+margin_top = 1.0
+margin_right = 144.0
+margin_bottom = 163.0
+texture = SubResource( 10 )
+expand = true
+
+[node name="Area-ch1" type="Area2D" parent="chair1/Follow-chair1/TextureRect"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="chair1/Follow-chair1/TextureRect/Area-ch1"]
+position = Vector2( 77, 81 )
+shape = SubResource( 11 )
 
 [node name="mes-port" type="TextureRect" parent="."]
 margin_left = 1255.0
@@ -164,3 +207,4 @@ valign = 1
 [connection signal="body_exited" from="Area2D" to="." method="_on_Area2D_body_exited"]
 [connection signal="body_entered" from="Area2D2" to="." method="_on_Area2D2_body_entered"]
 [connection signal="body_entered" from="Path2D/PathFollow2D/TextureButton/AreaButton" to="." method="_on_AreaButton_body_entered"]
+[connection signal="body_entered" from="chair1/Follow-chair1/TextureRect/Area-ch1" to="." method="_on_Areach1_body_entered"]

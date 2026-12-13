@@ -37,3 +37,8 @@ func _on_AreaButton_body_entered(body):
 	$"mes-port/Label".text = "Oh? Really?"
 	yield(get_tree().create_timer(3.0), "timeout")
 	$"mes-port/Label".text = "Take this"
+
+
+func _on_Areach1_body_entered(body):
+	set_physics_process(false)
+	get_tree().change_scene("res://scens/dead.tscn")

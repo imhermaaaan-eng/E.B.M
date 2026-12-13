@@ -32,6 +32,8 @@ func _on_dis_pressed():
 	$ColorRect2.visible = true
 	$Tween.interpolate_property($ColorRect2, "modulate:a", 0, 1, 3.0)
 	$Tween.start()
+	yield(get_tree().create_timer(3.0), "timeout")
+	get_tree().change_scene("res://scens/g-gammee.tscn")
 
 func _on_agr_pressed():
 	$AnimatedSprite.play("SM")

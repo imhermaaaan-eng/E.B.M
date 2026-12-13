@@ -25,3 +25,5 @@ func _on_Area2D_body_exited(body):
 func _on_Area22_body_entered(body):
 	$Tween.interpolate_property($Label2, "modulate:a", 0, 1, 2.0)
 	$Tween.start()
+	yield(get_tree().create_timer(2.5), "timeout")
+	get_tree().change_scene("res://scens/FINAL GMAE(ALMOST).tscn")
