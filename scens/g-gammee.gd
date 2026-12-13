@@ -29,3 +29,11 @@ func _on_Area2D_body_entered(body):
 
 func _on_Area2D2_body_entered(body):
 	$osi.position = Vector2(1100, 450)
+
+
+func _on_AreaButton_body_entered(body):
+	$Path2D/PathFollow2D/TextureButton.visible = false
+	$"mes-port/AnimatedSprite".play("say")
+	$"mes-port/Label".text = "Oh? Really?"
+	yield(get_tree().create_timer(3.0), "timeout")
+	$"mes-port/Label".text = "Take this"

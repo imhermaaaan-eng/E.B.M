@@ -14,7 +14,6 @@
 [ext_resource path="res://sprits/messir/mes-idk2.png" type="Texture" id=12]
 [ext_resource path="res://sprits/messir/mes-idk.png" type="Texture" id=13]
 [ext_resource path="res://scens/PathFollow2D.gd" type="Script" id=14]
-[ext_resource path="res://uv ui idc/buttms/third.png" type="Texture" id=15]
 [ext_resource path="res://uv ui idc/buttms/first1.png" type="Texture" id=16]
 
 [sub_resource type="AnimatedTexture" id=1]
@@ -33,12 +32,15 @@ radius = 52.0
 
 [sub_resource type="Curve2D" id=6]
 _data = {
-"points": PoolVector2Array( 0, 0, 0, 0, 1218, 312, 0, 0, 0, 0, 1142, 330, 0, 0, 0, 0, 1076, 360, 0, 0, 0, 0, 944, 468, 0, 0, 0, 0, 827, 519, 0, 0, 0, 0, 685, 535, 0, 0, 0, 0, 558, 556, 0, 0, 0, 0, 367, 554, 0, 0, 0, 0, 233, 540, 0, 0, 0, 0, 101, 481, 0, 0, 0, 0, 43, 378, 0, 0, 0, 0, 69, 240, 0, 0, 0, 0, 194, 204, 0, 0, 0, 0, 388, 158, 0, 0, 0, 0, 543, 107, 0, 0, 0, 0, 663, 168, 0, 0, 0, 0, 678, 248, 0, 0, 0, 0, 633, 346, 0, 0, 0, 0, 644, 399, 0, 0, 0, 0, 716, 424, 0, 0, 0, 0, 804, 376, 0, 0, 0, 0, 844, 269, 0, 0, 0, 0, 915, 212, 0, 0, 0, 0, 1029, 243, 0, 0, 0, 0, 1038, 336, 0, 0, 0, 0, 1037, 420, 0, 0, 0, 0, 1043, 483, 0, 0, 0, 0, 1000, 544, 0, 0, 0, 0, 949, 637, 0, 0, 0, 0, 829, 666, 0, 0, 0, 0, 602, 689, 0, 0, 0, 0, 488, 648, 0, 0, 0, 0, 439, 554, 0, 0, 0, 0, 370, 490, 0, 0, 0, 0, 373, 346, 0, 0, 0, 0, 432, 264, 0, 0, 0, 0, 522, 355, 0, 0, 0, 0, 563, 467, 0, 0, 0, 0, 693, 463, 0, 0, 0, 0, 888, 400, 0, 0, 0, 0, 983, 309, 0, 0, 0, 0, 1096, 270, 0, 0, 0, 0, 1162, 257, 0, 0, 0, 0, 1215, 263, 0, 0, 0, 0, 1225, 297, 0, 0, 0, 0, 1183, 396, 0, 0, 0, 0, 1149, 558, 0, 0, 0, 0, 1082, 599, 0, 0, 0, 0, 1021, 610, 0, 0, 0, 0, 906, 594, 0, 0, 0, 0, 711, 593, 0, 0, 0, 0, 592, 516, 0, 0, 0, 0, 444, 469, 0, 0, 0, 0, 310, 394, 0, 0, 0, 0, 316, 277, 0, 0, 0, 0, 441, 176, 0, 0, 0, 0, 563, 215, 0, 0, 0, 0, 571, 315, 0, 0, 0, 0, 597, 408, 0, 0, 0, 0, 719, 349, 0, 0, 0, 0, 759, 236, 0, 0, 0, 0, 874, 173, 0, 0, 0, 0, 1055, 161, 0, 0, 0, 0, 1134, 234, 0, 0, 0, 0, 1213, 223, 0, 0, 0, 0, 1299, 220, 0, 0, 0, 0, 1429, 233, 0, 0, 0, 0, 1551, 275, 0, 0, 0, 0, 1410, 292, 0, 0, 0, 0, 1318, 303, 0, 0, 0, 0, 1218, 312 )
+"points": PoolVector2Array( 0, 0, 0, 0, 1218, 312, 0, 0, 0, 0, 1142, 330, 0, 0, 0, 0, 1076, 360, 0, 0, 0, 0, 944, 468, 0, 0, 0, 0, 827, 519, 0, 0, 0, 0, 685, 535, 0, 0, 0, 0, 558, 556, 0, 0, 0, 0, 367, 554, 0, 0, 0, 0, 233, 540, 0, 0, 0, 0, 101, 481, 0, 0, 0, 0, 43, 378, 0, 0, 0, 0, 69, 240, 0, 0, 0, 0, 194, 204, 0, 0, 0, 0, 388, 158, 0, 0, 0, 0, 543, 107, 0, 0, 0, 0, 663, 168, 0, 0, 0, 0, 678, 248, 0, 0, 0, 0, 633, 346, 0, 0, 0, 0, 644, 399, 0, 0, 0, 0, 716, 424, 0, 0, 0, 0, 804, 376, 0, 0, 0, 0, 844, 269, 0, 0, 0, 0, 915, 212, 0, 0, 0, 0, 1029, 243, 0, 0, 0, 0, 1038, 336, 0, 0, 0, 0, 1037, 420, 0, 0, 0, 0, 1043, 483, 0, 0, 0, 0, 1000, 544, 0, 0, 0, 0, 949, 637, 0, 0, 0, 0, 829, 666, 0, 0, 0, 0, 602, 689, 0, 0, 0, 0, 488, 648, 0, 0, 0, 0, 439, 554, 0, 0, 0, 0, 370, 490, 0, 0, 0, 0, 373, 346, 0, 0, 0, 0, 432, 264, 0, 0, 0, 0, 522, 355, 0, 0, 0, 0, 563, 467, 0, 0, 0, 0, 693, 463, 0, 0, 0, 0, 888, 400, 0, 0, 0, 0, 983, 309, 0, 0, 0, 0, 1096, 270, 0, 0, 0, 0, 1162, 257, 0, 0, 0, 0, 1215, 263, 0, 0, 0, 0, 1225, 297, 0, 0, 0, 0, 1183, 396, 0, 0, 0, 0, 1149, 558, 0, 0, 0, 0, 1082, 599, 0, 0, 0, 0, 1021, 610, 0, 0, 0, 0, 906, 594, 0, 0, 0, 0, 711, 593, 0, 0, 0, 0, 592, 516, 0, 0, 0, 0, 444, 469, 0, 0, 0, 0, 310, 394, 0, 0, 0, 0, 316, 277, 0, 0, 0, 0, 441, 176, 0, 0, 0, 0, 563, 215, 0, 0, 0, 0, 571, 315, 0, 0, 0, 0, 597, 408, 0, 0, 0, 0, 719, 349, 0, 0, 0, 0, 759, 236, 0, 0, 0, 0, 874, 173, 0, 0, 0, 0, 1055, 161, 0, 0, 0, 0, 1134, 234, 0, 0, 0, 0, 1213, 223, 0, 0, 0, 0, 1299, 220, 0, 0, 0, 0, 1429, 233, 0, 0, 0, 0, 1589, 278, 0, 0, 0, 0, 1586, 278, 0, 0, 0, 0, 1482, 327, 0, 0, 0, 0, 1343, 330, 0, 0, 0, 0, 1270, 331, 0, 0, 0, 0, 1218, 312 )
 }
 
 [sub_resource type="DynamicFont" id=7]
 size = 33
 font_data = ExtResource( 11 )
+
+[sub_resource type="RectangleShape2D" id=8]
+extents = Vector2( 112, 38 )
 
 [sub_resource type="SpriteFrames" id=3]
 animations = [ {
@@ -66,10 +68,10 @@ font_data = ExtResource( 11 )
 script = ExtResource( 6 )
 
 [node name="bg" type="TextureRect" parent="."]
-margin_left = -5.0
-margin_top = -3.0
-margin_right = 1921.0
-margin_bottom = 1082.0
+margin_left = -10.0
+margin_top = -2.0
+margin_right = 1916.0
+margin_bottom = 1083.0
 texture = SubResource( 1 )
 expand = true
 
@@ -99,33 +101,42 @@ position = Vector2( -2, 0 )
 shape = SubResource( 2 )
 
 [node name="Path2D" type="Path2D" parent="."]
+position = Vector2( -1, 0 )
 curve = SubResource( 6 )
 
 [node name="PathFollow2D" type="PathFollow2D" parent="Path2D"]
-position = Vector2( 1550, 275 )
+position = Vector2( 1584, 277 )
+rotate = false
 script = ExtResource( 14 )
 
 [node name="TextureButton" type="TextureButton" parent="Path2D/PathFollow2D"]
-margin_left = 3.0
-margin_top = 3.0
-margin_right = 230.0
-margin_bottom = 79.0
+margin_left = 1.0
+margin_top = 2.0
+margin_right = 221.0
+margin_bottom = 74.0
 texture_normal = ExtResource( 16 )
-texture_pressed = ExtResource( 15 )
 expand = true
 
 [node name="Label" type="Label" parent="Path2D/PathFollow2D/TextureButton"]
-margin_left = 14.0
-margin_top = 10.0
-margin_right = 219.0
-margin_bottom = 70.0
+margin_left = 11.0
+margin_top = 8.0
+margin_right = 215.0
+margin_bottom = 68.0
 custom_colors/font_color = Color( 1, 1, 1, 1 )
 custom_fonts/font = SubResource( 7 )
 text = "no"
 align = 1
 valign = 1
 
+[node name="AreaButton" type="Area2D" parent="Path2D/PathFollow2D/TextureButton"]
+position = Vector2( 9, -1 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Path2D/PathFollow2D/TextureButton/AreaButton"]
+position = Vector2( 108, 41 )
+shape = SubResource( 8 )
+
 [node name="mes-port" type="TextureRect" parent="."]
+visible = false
 margin_left = 1255.0
 margin_top = -9.0
 margin_right = 1926.0
@@ -153,3 +164,4 @@ valign = 1
 [connection signal="body_entered" from="Area2D" to="." method="_on_Area2D_body_entered"]
 [connection signal="body_exited" from="Area2D" to="." method="_on_Area2D_body_exited"]
 [connection signal="body_entered" from="Area2D2" to="." method="_on_Area2D2_body_entered"]
+[connection signal="body_entered" from="Path2D/PathFollow2D/TextureButton/AreaButton" to="." method="_on_AreaButton_body_entered"]
