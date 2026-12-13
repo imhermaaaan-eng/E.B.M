@@ -7,10 +7,7 @@ var velocity = Vector2.ZERO
 
 
 # Called when the node enters the scene tree for the first time.
-func _ready():
-	set_physics_process(false)
-	yield(get_tree().create_timer(2.0), "timeout")
-	set_physics_process(true)
+
 func _process(delta):
 	$Sprite.rotation_degrees += 360 * delta
 
