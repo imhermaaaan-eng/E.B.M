@@ -42,3 +42,8 @@ func _on_AreaButton_body_entered(body):
 func _on_Areach1_body_entered(body):
 	set_physics_process(false)
 	get_tree().change_scene("res://scens/dead.tscn")
+
+
+func _on_Areach2_body_entered(body):
+	set_physics_process(false)
+	get_tree().change_scene("res://scens/dead.tscn")
