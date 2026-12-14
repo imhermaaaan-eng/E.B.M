@@ -13,7 +13,7 @@ func _ready():
 	set_process(true)
 # Called when the node enters the scene tree for the first time.
 func _process(delta):
-	offset += 650 * delta
+	offset += 200 * delta
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

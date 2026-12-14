@@ -101,8 +101,9 @@ func _on_fgfdsg_body_entered(body):
 
 
 func _on_teryrg_body_entered(body):
-	$Path2D/PathFollow2D/TextureButton.visible = false
+	$Path2D4/grgfdg/TextureButton.visible = false
 	$"mes-port/AnimatedSprite".play("an-tell")
+	yield(get_tree().create_timer(2.0), "timeout")
 	$"mes-port/Label".text = "WHAT..? So...Rude"
 	yield(get_tree().create_timer(3.0), "timeout")
 	$"mes-port/Label".text = "I DONT NEED RUDE VINYL."
