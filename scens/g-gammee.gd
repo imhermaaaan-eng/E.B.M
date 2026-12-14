@@ -34,14 +34,20 @@ func _on_Area2D2_body_entered(body):
 
 func _on_AreaButton_body_entered(body):
 	$Path2D/PathFollow2D/TextureButton.visible = false
+	if $"mes-port/AnimatedSprite".animation in ["an-tell", "an-s"]:
+		return
 	$"mes-port/AnimatedSprite".play("say")
 	$"mes-port/Label".text = "Oh? Really?"
 	yield(get_tree().create_timer(3.0), "timeout")
+	if $"mes-port/AnimatedSprite".animation != "say":
+		return
 	$"mes-port/Label".text = "Take this"
 	yield(get_tree().create_timer(3.0), "timeout")
 	$"mes-port/Label".text = ""
 	$"mes-port/AnimatedSprite".play("irritated")
 	yield(get_tree().create_timer(25.0), "timeout")
+	if $"mes-port/Label".text != "" or $"mes-port/AnimatedSprite".animation != "irritated":
+		return
 	$"mes-port/AnimatedSprite".play("say")
 	$"mes-port/Label".text = "Amazing! You so stubborn"
 	yield(get_tree().create_timer(3.0), "timeout")
